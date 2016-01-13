@@ -2,9 +2,10 @@
 
 ### Todo...
 
- - [ ] Get answer to [#946][0]
- - [ ] Learn how to compile libphonenumber by hand in OSX
- - [ ] [Build Homebrew Formula][2] & Submit PR
+ - [x] Get answer to [#946][0]
+ - [x] Learn how to compile libphonenumber by hand in OSX
+ - [ ] [Build Homebrew Formula][2]
+ - [ ] Submit PR to homebrew
 
 ## ArchLinux
 
