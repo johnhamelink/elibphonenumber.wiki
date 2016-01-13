@@ -4,7 +4,7 @@
 
  - [ ] Get answer to [#946][0]
  - [ ] Learn how to compile libphonenumber by hand in OSX
- - [ ] Build Homebrew Formula & Submit PR
+ - [ ] [Build Homebrew Formula][2] & Submit PR
 
 ## ArchLinux
 
@@ -63,3 +63,4 @@ make package
 
 [0]:https://github.com/googlei18n/libphonenumber/issues/946
 [1]:https://aur.archlinux.org/packages/libphonenumber
+[2]:https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Formula-Cookbook.md
