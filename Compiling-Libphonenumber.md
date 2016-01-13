@@ -1,3 +1,11 @@
+## OSX
+
+### Todo...
+
+## ArchLinux
+
+[Arch has libphonenumber in its AUR][1]. You can use your favourite method to install libphonenumber using the PKGBUILD provided by the AUR package as you'd normally do, and it should "just work" for you.
+
 ## Ubuntu
 
 On ubuntu, before compiling libphonenumber, you need the following dependencies:
@@ -48,3 +56,5 @@ cmake ..
 log "Building Package"
 make package
 ```
+
+[1]:https://aur.archlinux.org/packages/libphonenumber
