@@ -31,7 +31,7 @@ You can run the following to build a `.deb` for ubuntu:
 
 LIB_PHONE_NUMBER_REPO=https://github.com/googlei18n/libphonenumber.git
 LIB_PHONE_NUMBER_REV=master
-BUILD_NUMBER=1
+BUILD_NUMBER=0
 
 function log()
 {
