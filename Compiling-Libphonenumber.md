@@ -1,6 +1,12 @@
 ## OSX
 
-### Todo...
+You can get libphonenumber by running:
+
+```sh
+brew install https://raw.githubusercontent.com/Homebrew/homebrew/4933a1dee8fb06446a9be42e8818fec28450823b/Library/Formula/libphonenumber.rb
+```
+
+#### Todo...
 
  - [x] Get answer to [#946][0]
  - [x] Learn how to compile libphonenumber by hand in OSX
