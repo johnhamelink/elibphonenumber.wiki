@@ -2,6 +2,10 @@
 
 ### Todo...
 
+ - [ ] Get answer to [#946][0]
+ - [ ] Learn how to compile libphonenumber by hand in OSX
+ - [ ] Build Homebrew Formula & Submit PR
+
 ## ArchLinux
 
 [Arch has libphonenumber in its AUR][1]. You can use your favourite method to install libphonenumber using the PKGBUILD provided by the AUR package as you'd normally do, and it should "just work" for you.
@@ -57,4 +61,5 @@ log "Building Package"
 make package
 ```
 
+[0]:https://github.com/googlei18n/libphonenumber/issues/946
 [1]:https://aur.archlinux.org/packages/libphonenumber
