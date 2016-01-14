@@ -1,11 +1,6 @@
 ## OSX
 
-[There is a PR outstanding in Homebrew][1] which will allow you to run `brew install libphonenumber`. While we're waiting for it to be merged, you can get libphonenumber right now by running:
-
-```sh
-brew install https://raw.githubusercontent.com/johnhamelink/homebrew/libphonenumber/Library/Formula/libphonenumber.rb
-```
-
+Using Homebrew, simply run `brew install libphonenumber`.
 
 ## ArchLinux
 
