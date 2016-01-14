@@ -1,17 +1,11 @@
 ## OSX
 
-You can get libphonenumber by running:
+[There is a PR outstanding in Homebrew][1] which will allow you to run `brew install libphonenumber`. While we're waiting for it to be merged, you can get libphonenumber right now by running:
 
 ```sh
 brew install https://raw.githubusercontent.com/johnhamelink/homebrew/libphonenumber/Library/Formula/libphonenumber.rb
 ```
 
-#### Todo...
-
- - [x] Get answer to [#946][0]
- - [x] Learn how to compile libphonenumber by hand in OSX
- - [x] [Build Homebrew Formula][2]
- - [x] [Submit PR to homebrew][3]
 
 ## ArchLinux
 
@@ -69,7 +63,5 @@ log "Building Package"
 make package
 ```
 
-[0]:https://github.com/googlei18n/libphonenumber/issues/946
 [1]:https://aur.archlinux.org/packages/libphonenumber
-[2]:https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Formula-Cookbook.md
-[3]:https://github.com/Homebrew/homebrew/pull/48040
+[2]:https://github.com/Homebrew/homebrew/pull/48040
