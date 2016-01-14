@@ -3,7 +3,7 @@
 You can get libphonenumber by running:
 
 ```sh
-brew install https://raw.githubusercontent.com/Homebrew/homebrew/4933a1dee8fb06446a9be42e8818fec28450823b/Library/Formula/libphonenumber.rb
+brew install https://raw.githubusercontent.com/johnhamelink/homebrew/libphonenumber/Library/Formula/libphonenumber.rb
 ```
 
 #### Todo...
