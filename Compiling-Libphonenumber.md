@@ -7,8 +7,13 @@ Using Homebrew, simply run `brew install libphonenumber`.
 [Arch has libphonenumber in its AUR][1]. You can use your favourite method to install libphonenumber using the PKGBUILD provided by the AUR package as you'd normally do, and it should "just work" for you.
 
 ## Ubuntu
+Some Ubuntu distributions have libphonenumber. In this case:
 
-On ubuntu, before compiling libphonenumber, you need the following dependencies:
+```
+sudo apt-get install libphonenumber-dev libgeocoding-dev
+```
+
+Otherwise, you'll need to compile from scratch. You need the following dependencies:
 
 ```sh
 # Works on Ubuntu Vivid and up
